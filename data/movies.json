@@ -10,7 +10,7 @@
     "original_language": "tr",
     "original_title": "2 Aile Aras\u0131nda",
     "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-    "popularity": 386.8582,
+    "popularity": 366.336,
     "poster_path": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
     "release_date": "2026-12-03",
     "softcore": false,
@@ -20,7 +20,7 @@
   },
   {
     "adult": false,
-    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "genre_ids": [
       878,
       28,
@@ -33,7 +33,7 @@
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "popularity": 337.9797,
     "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "release_date": "2026-12-16",
+    "release_date": "2026-12-15",
     "softcore": false,
     "video": false,
     "vote_average": 0.0,
@@ -57,8 +57,8 @@
     "release_date": "2026-07-15",
     "softcore": false,
     "video": false,
-    "vote_average": 8.047,
-    "vote_count": 5937
+    "vote_average": 8.046,
+    "vote_count": 5956
   },
   {
     "adult": false,
@@ -73,13 +73,13 @@
     "original_language": "en",
     "original_title": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-    "popularity": 237.1025,
+    "popularity": 233.1029,
     "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
     "release_date": "2026-10-19",
     "softcore": false,
     "video": false,
-    "vote_average": 7.7,
-    "vote_count": 882
+    "vote_average": 7.705,
+    "vote_count": 911
   },
   {
     "adult": false,
@@ -100,12 +100,12 @@
     "release_date": "2025-11-20",
     "softcore": false,
     "video": false,
-    "vote_average": 6.6,
-    "vote_count": 9
+    "vote_average": 6.95,
+    "vote_count": 10
   },
   {
     "adult": false,
-    "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "genre_ids": [
       878,
       28,
@@ -122,7 +122,7 @@
     "softcore": false,
     "video": false,
     "vote_average": 8.4,
-    "vote_count": 7480
+    "vote_count": 7498
   },
   {
     "adult": false,
@@ -137,35 +137,13 @@
     "original_language": "en",
     "original_title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "popularity": 191.4983,
+    "popularity": 181.2225,
     "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "release_date": "2026-11-18",
     "softcore": false,
     "video": false,
-    "vote_average": 7.6,
-    "vote_count": 653
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-    "genre_ids": [
-      10751,
-      35,
-      28,
-      14
-    ],
-    "id": 1137888,
-    "title": "The Man with the Bag",
-    "original_language": "en",
-    "original_title": "The Man with the Bag",
-    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-    "popularity": 163.6186,
-    "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-    "release_date": "2026-12-02",
-    "softcore": false,
-    "video": false,
-    "vote_average": 6.502,
-    "vote_count": 291
+    "vote_average": 7.623,
+    "vote_count": 664
   },
   {
     "adult": false,
@@ -181,52 +159,56 @@
     "original_language": "ta",
     "original_title": "\u0b9a\u0bc0\u0ba9\u0bcd",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-    "popularity": 168.1956,
+    "popularity": 162.8662,
     "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
     "release_date": "2026-11-05",
     "softcore": false,
     "video": false,
-    "vote_average": 7.8,
-    "vote_count": 38
+    "vote_average": 7.575,
+    "vote_count": 40
   },
   {
     "adult": false,
-    "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
     "genre_ids": [
-      53
-    ],
-    "id": 1255833,
-    "title": "Whalefall",
-    "original_language": "en",
-    "original_title": "Whalefall",
-    "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-    "popularity": 101.9636,
-    "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-    "release_date": "2026-10-14",
-    "softcore": false,
-    "video": false,
-    "vote_average": 7.209,
-    "vote_count": 443
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-    "genre_ids": [
+      10751,
+      35,
       28,
       14
     ],
-    "id": 1153576,
-    "title": "Street Fighter",
+    "id": 1137888,
+    "title": "The Man with the Bag",
     "original_language": "en",
-    "original_title": "Street Fighter",
-    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-    "popularity": 104.7562,
-    "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "release_date": "2026-10-13",
+    "original_title": "The Man with the Bag",
+    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+    "popularity": 138.9458,
+    "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "release_date": "2026-12-02",
     "softcore": false,
     "video": false,
-    "vote_average": 6.5,
-    "vote_count": 620
+    "vote_average": 6.516,
+    "vote_count": 306
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53
+    ],
+    "id": 1437511,
+    "title": "How to Rob a Bank",
+    "original_language": "en",
+    "original_title": "How to Rob a Bank",
+    "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+    "popularity": 122.206,
+    "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+    "release_date": "2026-11-10",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.425,
+    "vote_count": 146
   },
   {
     "adult": false,
@@ -241,12 +223,12 @@
     "original_title": "Dune: Part Three",
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "popularity": 116.9149,
-    "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "poster_path": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
     "release_date": "2026-12-15",
     "softcore": false,
     "video": false,
-    "vote_average": 7.3,
-    "vote_count": 4
+    "vote_average": 5.4,
+    "vote_count": 16
   },
   {
     "adult": false,
@@ -266,7 +248,7 @@
     "softcore": false,
     "video": false,
     "vote_average": 7.477,
-    "vote_count": 13260
+    "vote_count": 13268
   },
   {
     "adult": false,
@@ -286,8 +268,47 @@
     "release_date": "2026-10-22",
     "softcore": false,
     "video": false,
-    "vote_average": 8.3,
-    "vote_count": 384
+    "vote_average": 8.31,
+    "vote_count": 392
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+    "genre_ids": [
+      28,
+      14
+    ],
+    "id": 1153576,
+    "title": "Street Fighter",
+    "original_language": "en",
+    "original_title": "Street Fighter",
+    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+    "popularity": 104.7562,
+    "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "release_date": "2026-10-13",
+    "softcore": false,
+    "video": false,
+    "vote_average": 6.457,
+    "vote_count": 624
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "genre_ids": [
+      53
+    ],
+    "id": 1255833,
+    "title": "Whalefall",
+    "original_language": "en",
+    "original_title": "Whalefall",
+    "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+    "popularity": 101.9636,
+    "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+    "release_date": "2026-10-14",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.193,
+    "vote_count": 448
   },
   {
     "adult": false,
@@ -306,8 +327,8 @@
     "release_date": "2026-08-01",
     "softcore": false,
     "video": false,
-    "vote_average": 6.65,
-    "vote_count": 10
+    "vote_average": 6.5,
+    "vote_count": 11
   },
   {
     "adult": false,
@@ -325,12 +346,12 @@
     "release_date": "2026-10-16",
     "softcore": false,
     "video": false,
-    "vote_average": 8.31,
-    "vote_count": 472
+    "vote_average": 8.322,
+    "vote_count": 483
   },
   {
     "adult": false,
-    "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+    "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
     "genre_ids": [
       35,
       18
@@ -340,34 +361,33 @@
     "original_language": "en",
     "original_title": "The Gallerist",
     "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-    "popularity": 84.0762,
+    "popularity": 74.552,
     "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
     "release_date": "2026-12-04",
     "softcore": false,
     "video": false,
-    "vote_average": 6.071,
-    "vote_count": 85
+    "vote_average": 6.136,
+    "vote_count": 88
   },
   {
     "adult": false,
-    "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+    "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
     "genre_ids": [
-      28,
-      80,
-      53
+      878,
+      12
     ],
-    "id": 1437511,
-    "title": "How to Rob a Bank",
+    "id": 693134,
+    "title": "Dune: Part Two",
     "original_language": "en",
-    "original_title": "How to Rob a Bank",
-    "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-    "popularity": 122.9274,
-    "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "release_date": "2026-11-10",
+    "original_title": "Dune: Part Two",
+    "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+    "popularity": 82.7078,
+    "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+    "release_date": "2024-02-27",
     "softcore": false,
     "video": false,
-    "vote_average": 6.398,
-    "vote_count": 122
+    "vote_average": 8.145,
+    "vote_count": 9219
   },
   {
     "adult": false,
@@ -383,7 +403,7 @@
     "original_language": "th",
     "original_title": "\u0e1b\u0e23\u0e30\u0e40\u0e2a\u0e23\u0e34\u0e10",
     "overview": "A car rental company owner accidentally witnesses a murder, making him and his family targets of a ruthless gang.",
-    "popularity": 82.243,
+    "popularity": 80.2589,
     "poster_path": "/2iWR5FvZtEElfHsAbCe0RO4NViW.jpg",
     "release_date": "2026-11-26",
     "softcore": false,
@@ -393,23 +413,43 @@
   },
   {
     "adult": false,
-    "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+    "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
     "genre_ids": [
       878,
       12
     ],
-    "id": 693134,
-    "title": "Dune: Part Two",
+    "id": 687163,
+    "title": "Project Hail Mary",
     "original_language": "en",
-    "original_title": "Dune: Part Two",
-    "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-    "popularity": 82.2914,
-    "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-    "release_date": "2024-02-27",
+    "original_title": "Project Hail Mary",
+    "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+    "popularity": 71.7763,
+    "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+    "release_date": "2026-03-15",
     "softcore": false,
     "video": false,
-    "vote_average": 8.147,
-    "vote_count": 9207
+    "vote_average": 8.604,
+    "vote_count": 9227
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+    "genre_ids": [
+      878,
+      12
+    ],
+    "id": 438631,
+    "title": "Dune",
+    "original_language": "en",
+    "original_title": "Dune",
+    "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+    "popularity": 71.127,
+    "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+    "release_date": "2021-09-15",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.788,
+    "vote_count": 16199
   },
   {
     "adult": false,
@@ -424,53 +464,13 @@
     "original_language": "ko",
     "original_title": "\ud638\ud504",
     "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
-    "popularity": 68.9153,
+    "popularity": 64.9734,
     "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
     "release_date": "2026-07-15",
     "softcore": false,
     "video": false,
-    "vote_average": 7.0,
-    "vote_count": 964
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-    "genre_ids": [
-      878,
-      12
-    ],
-    "id": 687163,
-    "title": "Project Hail Mary",
-    "original_language": "en",
-    "original_title": "Project Hail Mary",
-    "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-    "popularity": 72.4275,
-    "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-    "release_date": "2026-03-15",
-    "softcore": false,
-    "video": false,
-    "vote_average": 8.606,
-    "vote_count": 9213
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-    "genre_ids": [
-      878,
-      12
-    ],
-    "id": 438631,
-    "title": "Dune",
-    "original_language": "en",
-    "original_title": "Dune",
-    "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
-    "popularity": 69.6575,
-    "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-    "release_date": "2021-09-15",
-    "softcore": false,
-    "video": false,
-    "vote_average": 7.789,
-    "vote_count": 16188
+    "vote_average": 7.043,
+    "vote_count": 980
   },
   {
     "adult": false,
@@ -487,56 +487,13 @@
     "original_language": "en",
     "original_title": "Hexed",
     "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-    "popularity": 66.9319,
+    "popularity": 61.3212,
     "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
     "release_date": "2026-11-25",
     "softcore": false,
     "video": false,
-    "vote_average": 6.397,
-    "vote_count": 107
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-    "genre_ids": [
-      878,
-      18
-    ],
-    "id": 858035,
-    "title": "Klara and the Sun",
-    "original_language": "en",
-    "original_title": "Klara and the Sun",
-    "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-    "popularity": 62.2627,
-    "poster_path": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-    "release_date": "2026-10-21",
-    "softcore": false,
-    "video": false,
-    "vote_average": 5.992,
-    "vote_count": 63
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "genre_ids": [
-      16,
-      10751,
-      35,
-      12,
-      14
-    ],
-    "id": 1595124,
-    "title": "Steps",
-    "original_language": "en",
-    "original_title": "Steps",
-    "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
-    "popularity": 59.5011,
-    "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-    "release_date": "2026-11-20",
-    "softcore": false,
-    "video": false,
-    "vote_average": 7.362,
-    "vote_count": 225
+    "vote_average": 6.4,
+    "vote_count": 110
   },
   {
     "adult": false,
@@ -555,8 +512,28 @@
     "release_date": "2026-11-04",
     "softcore": false,
     "video": false,
-    "vote_average": 8.59,
-    "vote_count": 50
+    "vote_average": 8.5,
+    "vote_count": 51
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+    "genre_ids": [
+      878,
+      18
+    ],
+    "id": 858035,
+    "title": "Klara and the Sun",
+    "original_language": "en",
+    "original_title": "Klara and the Sun",
+    "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+    "popularity": 62.8685,
+    "poster_path": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+    "release_date": "2026-10-21",
+    "softcore": false,
+    "video": false,
+    "vote_average": 5.948,
+    "vote_count": 67
   },
   {
     "adult": false,
@@ -572,13 +549,13 @@
     "original_language": "ja",
     "original_title": "\u5343\u3068\u5343\u5c0b\u306e\u795e\u96a0\u3057",
     "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-    "popularity": 49.5008,
+    "popularity": 48.7226,
     "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
     "release_date": "2001-07-20",
     "softcore": false,
     "video": false,
     "vote_average": 8.537,
-    "vote_count": 19369
+    "vote_count": 19380
   },
   {
     "adult": false,
@@ -597,8 +574,8 @@
     "release_date": "2026-09-25",
     "softcore": false,
     "video": false,
-    "vote_average": 7.8,
-    "vote_count": 320
+    "vote_average": 7.812,
+    "vote_count": 325
   },
   {
     "adult": false,
@@ -618,8 +595,8 @@
     "release_date": "2026-01-21",
     "softcore": false,
     "video": false,
-    "vote_average": 7.616,
-    "vote_count": 151
+    "vote_average": 7.584,
+    "vote_count": 154
   },
   {
     "adult": false,
@@ -637,28 +614,8 @@
     "release_date": "2026-06-13",
     "softcore": false,
     "video": false,
-    "vote_average": 7.322,
-    "vote_count": 222
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-    "genre_ids": [
-      18,
-      36
-    ],
-    "id": 1286656,
-    "title": "I Play Rocky",
-    "original_language": "en",
-    "original_title": "I Play Rocky",
-    "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky\u2014he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-    "popularity": 27.7339,
-    "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-    "release_date": "2026-11-06",
-    "softcore": false,
-    "video": false,
-    "vote_average": 8.269,
-    "vote_count": 130
+    "vote_average": 7.3,
+    "vote_count": 226
   },
   {
     "adult": false,
@@ -679,7 +636,27 @@
     "softcore": false,
     "video": false,
     "vote_average": 7.89,
-    "vote_count": 18853
+    "vote_count": 18858
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "id": 1286656,
+    "title": "I Play Rocky",
+    "original_language": "en",
+    "original_title": "I Play Rocky",
+    "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky\u2014he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+    "popularity": 27.7339,
+    "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+    "release_date": "2026-11-06",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.3,
+    "vote_count": 131
   },
   {
     "adult": false,
@@ -701,8 +678,28 @@
     "release_date": "2026-10-31",
     "softcore": false,
     "video": false,
-    "vote_average": 7.3,
-    "vote_count": 45
+    "vote_average": 7.319,
+    "vote_count": 47
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+    "genre_ids": [
+      10402,
+      18
+    ],
+    "id": 1452168,
+    "title": "Behemoth!",
+    "original_language": "en",
+    "original_title": "Behemoth!",
+    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+    "popularity": 25.9995,
+    "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+    "release_date": "2026-12-02",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.186,
+    "vote_count": 35
   },
   {
     "adult": false,
@@ -727,26 +724,6 @@
   },
   {
     "adult": false,
-    "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-    "genre_ids": [
-      10402,
-      18
-    ],
-    "id": 1452168,
-    "title": "Behemoth!",
-    "original_language": "en",
-    "original_title": "Behemoth!",
-    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "popularity": 25.9995,
-    "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-    "release_date": "2026-12-02",
-    "softcore": false,
-    "video": false,
-    "vote_average": 7.2,
-    "vote_count": 33
-  },
-  {
-    "adult": false,
     "backdrop_path": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
     "genre_ids": [
       53,
@@ -763,8 +740,8 @@
     "release_date": "2026-09-23",
     "softcore": false,
     "video": false,
-    "vote_average": 6.671,
-    "vote_count": 568
+    "vote_average": 6.672,
+    "vote_count": 572
   },
   {
     "adult": false,
@@ -783,8 +760,8 @@
     "release_date": "2026-10-29",
     "softcore": false,
     "video": false,
-    "vote_average": 6.609,
-    "vote_count": 316
+    "vote_average": 6.599,
+    "vote_count": 318
   },
   {
     "adult": false,
@@ -804,28 +781,8 @@
     "release_date": "2026-05-21",
     "softcore": false,
     "video": false,
-    "vote_average": 8.161,
-    "vote_count": 1697
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "id": 1585239,
-    "title": "Club Kid",
-    "original_language": "en",
-    "original_title": "Club Kid",
-    "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-    "popularity": 19.7402,
-    "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "release_date": "2026-11-04",
-    "softcore": false,
-    "video": false,
-    "vote_average": 8.0,
-    "vote_count": 85
+    "vote_average": 8.157,
+    "vote_count": 1700
   },
   {
     "adult": false,
@@ -845,8 +802,28 @@
     "release_date": "2026-09-07",
     "softcore": false,
     "video": false,
-    "vote_average": 8.1,
-    "vote_count": 930
+    "vote_average": 8.078,
+    "vote_count": 935
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "id": 1585239,
+    "title": "Club Kid",
+    "original_language": "en",
+    "original_title": "Club Kid",
+    "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+    "popularity": 19.7402,
+    "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+    "release_date": "2026-11-04",
+    "softcore": false,
+    "video": false,
+    "vote_average": 7.861,
+    "vote_count": 90
   },
   {
     "adult": false,
@@ -862,13 +839,13 @@
     "original_language": "en",
     "original_title": "Batman: Knightfall Part 1: Knightfall",
     "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
-    "popularity": 22.0279,
+    "popularity": 23.3158,
     "poster_path": "/360qdtu2hLnqMu8SVHMywn420w1.jpg",
     "release_date": "2026-08-25",
     "softcore": false,
     "video": false,
-    "vote_average": 9.1,
-    "vote_count": 527
+    "vote_average": 9.051,
+    "vote_count": 529
   },
   {
     "adult": false,
@@ -884,13 +861,13 @@
     "original_language": "en",
     "original_title": "Avatar Aang: The Last Airbender",
     "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-    "popularity": 35.9787,
+    "popularity": 34.3115,
     "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
     "release_date": "2026-07-24",
     "softcore": false,
     "video": false,
-    "vote_average": 8.923,
-    "vote_count": 1510
+    "vote_average": 8.918,
+    "vote_count": 1511
   },
   {
     "adult": false,
@@ -906,13 +883,13 @@
     "original_language": "en",
     "original_title": "Swapped",
     "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat\u2014one that could endanger not only their species, but the entire valley they call home.",
-    "popularity": 24.2046,
+    "popularity": 24.4198,
     "poster_path": "/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
     "release_date": "2026-05-01",
     "softcore": false,
     "video": false,
-    "vote_average": 8.811,
-    "vote_count": 2346
+    "vote_average": 8.81,
+    "vote_count": 2345
   },
   {
     "adult": false,
@@ -927,13 +904,13 @@
     "original_language": "ja",
     "original_title": "\u5287\u5834\u7248\u300c\u9b3c\u6ec5\u306e\u5203\u300d\u7121\u9650\u57ce\u7de8 \u7b2c\u4e00\u7ae0 \u7317\u7aa9\u5ea7\u518d\u6765",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-    "popularity": 28.0952,
+    "popularity": 29.0909,
     "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "release_date": "2025-07-18",
     "softcore": false,
     "video": false,
-    "vote_average": 8.794,
-    "vote_count": 2426
+    "vote_average": 8.789,
+    "vote_count": 2428
   },
   {
     "adult": false,
@@ -947,7 +924,7 @@
     "original_language": "es",
     "original_title": "Socias por accidente",
     "overview": "Two women discover they were both scammed by the same man (who also got them pregnant). They form an alliance to take revenge.",
-    "popularity": 9.9765,
+    "popularity": 9.8625,
     "poster_path": "/j0CIVzeR7hRAPBPGR54qDZoOQpp.jpg",
     "release_date": "2026-03-12",
     "softcore": false,
@@ -967,13 +944,13 @@
     "original_language": "en",
     "original_title": "The Shawshank Redemption",
     "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
-    "popularity": 58.3641,
+    "popularity": 61.6243,
     "poster_path": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
     "release_date": "1994-09-23",
     "softcore": false,
     "video": false,
     "vote_average": 8.736,
-    "vote_count": 32056
+    "vote_count": 32070
   },
   {
     "adult": false,
@@ -988,13 +965,13 @@
     "original_language": "es",
     "original_title": "La captura",
     "overview": "Two Mexican officers must survive the final hours of their shift after crossing a ruthless cartel boss.",
-    "popularity": 13.2507,
+    "popularity": 13.9982,
     "poster_path": "/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
     "release_date": "2026-08-21",
     "softcore": false,
     "video": false,
-    "vote_average": 8.728,
-    "vote_count": 1013
+    "vote_average": 8.727,
+    "vote_count": 1014
   },
   {
     "adult": false,
@@ -1008,13 +985,13 @@
     "original_language": "en",
     "original_title": "The Godfather",
     "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
-    "popularity": 53.7794,
+    "popularity": 55.325,
     "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
     "release_date": "1972-03-14",
     "softcore": false,
     "video": false,
     "vote_average": 8.691,
-    "vote_count": 24142
+    "vote_count": 24151
   },
   {
     "adult": false,
@@ -1027,13 +1004,13 @@
     "original_language": "en",
     "original_title": "12 Angry Men",
     "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
-    "popularity": 26.9371,
+    "popularity": 26.9915,
     "poster_path": "/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
     "release_date": "1957-04-10",
     "softcore": false,
     "video": false,
-    "vote_average": 8.58,
-    "vote_count": 10696
+    "vote_average": 8.581,
+    "vote_count": 10704
   },
   {
     "adult": false,
@@ -1047,13 +1024,13 @@
     "original_language": "en",
     "original_title": "The Godfather Part II",
     "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
-    "popularity": 30.5471,
+    "popularity": 29.6974,
     "poster_path": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
     "release_date": "1974-12-20",
     "softcore": false,
     "video": false,
-    "vote_average": 8.574,
-    "vote_count": 14724
+    "vote_average": 8.575,
+    "vote_count": 14730
   },
   {
     "adult": false,
@@ -1068,13 +1045,13 @@
     "original_language": "en",
     "original_title": "Schindler's List",
     "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
-    "popularity": 30.7358,
+    "popularity": 29.8943,
     "poster_path": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
     "release_date": "1993-12-15",
     "softcore": false,
     "video": false,
     "vote_average": 8.571,
-    "vote_count": 18302
+    "vote_count": 18312
   },
   {
     "adult": false,
@@ -1088,13 +1065,33 @@
     "original_language": "nl",
     "original_title": "Young Hearts",
     "overview": "14-year-old Elias increasingly feels like an outsider in his village. When he meets his new neighbour of the same age, Alexander, Elias is confronted with his burgeoning sexuality.",
-    "popularity": 13.9036,
+    "popularity": 13.3395,
     "poster_path": "/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg",
     "release_date": "2024-10-26",
     "softcore": false,
     "video": false,
     "vote_average": 8.6,
     "vote_count": 342
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+    "genre_ids": [
+      10402,
+      18
+    ],
+    "id": 936075,
+    "title": "Michael",
+    "original_language": "en",
+    "original_title": "Michael",
+    "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+    "popularity": 30.1242,
+    "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+    "release_date": "2026-04-22",
+    "softcore": false,
+    "video": false,
+    "vote_average": 8.549,
+    "vote_count": 4866
   },
   {
     "adult": false,
@@ -1110,33 +1107,13 @@
     "original_language": "ja",
     "original_title": "\u5287\u5834\u7248 \u30c1\u30a7\u30f3\u30bd\u30fc\u30de\u30f3 \u30ec\u30bc\u7bc7",
     "overview": "In a world where devils are born from humanity\u2019s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small caf\u00e9. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known\u2014a glimpse of an ordinary life beyond bloodshed and chaos.",
-    "popularity": 28.6414,
+    "popularity": 27.5421,
     "poster_path": "/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
     "release_date": "2025-09-19",
     "softcore": false,
     "video": false,
-    "vote_average": 8.552,
-    "vote_count": 1360
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-    "genre_ids": [
-      10402,
-      18
-    ],
-    "id": 936075,
-    "title": "Michael",
-    "original_language": "en",
-    "original_title": "Michael",
-    "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-    "popularity": 30.3845,
-    "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-    "release_date": "2026-04-22",
-    "softcore": false,
-    "video": false,
-    "vote_average": 8.551,
-    "vote_count": 4864
+    "vote_average": 8.549,
+    "vote_count": 1361
   },
   {
     "adult": false,
@@ -1151,13 +1128,13 @@
     "original_language": "en",
     "original_title": "The Dark Knight",
     "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
-    "popularity": 56.7434,
+    "popularity": 58.4541,
     "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
     "release_date": "2008-07-16",
     "softcore": false,
     "video": false,
     "vote_average": 8.542,
-    "vote_count": 37619
+    "vote_count": 37631
   },
   {
     "adult": false,
@@ -1172,7 +1149,7 @@
     "original_language": "th",
     "original_title": "\u0e40\u0e25\u0e37\u0e2d\u0e14\u0e23\u0e31\u0e01\u0e19\u0e31\u0e01\u0e06\u0e48\u0e32",
     "overview": "Hunted for her rare blood type, a caged woman vows to fight alongside the assassin she loves to protect their future when an old enemy resurfaces.",
-    "popularity": 10.0311,
+    "popularity": 10.1078,
     "poster_path": "/ul4dQcA68mtSx8J56N5gEcaCCtP.jpg",
     "release_date": "2026-05-06",
     "softcore": false,
@@ -1193,13 +1170,13 @@
     "original_language": "en",
     "original_title": "The Lord of the Rings: The Return of the King",
     "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.\u200b",
-    "popularity": 45.0235,
+    "popularity": 43.0721,
     "poster_path": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
     "release_date": "2003-12-17",
     "softcore": false,
     "video": false,
     "vote_average": 8.51,
-    "vote_count": 28015
+    "vote_count": 28025
   },
   {
     "adult": false,
@@ -1214,12 +1191,12 @@
     "original_language": "en",
     "original_title": "The Green Mile",
     "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
-    "popularity": 36.7737,
+    "popularity": 35.561,
     "poster_path": "/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
     "release_date": "1999-12-10",
     "softcore": false,
     "video": false,
     "vote_average": 8.504,
-    "vote_count": 20274
+    "vote_count": 20283
   }
 ]
